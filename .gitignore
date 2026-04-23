@@ -1,0 +1,36 @@
+# VB6 Integration - Git Ignore
+
+# Arquivos gerados pelo VB6 IDE
+*.vbw
+*.log
+
+# Arquivos de backup do VB6
+*.bak
+*.tmp
+
+# Arquivos compilados VB6
+*.exe
+*.dll
+*.ocx
+
+# Pasta de build (se compilar aqui)
+build/
+dist/
+
+# Logs de debug
+logs/
+*.log
+
+# Configurações locais
+config.local.ini
+
+# Arquivos temporários Windows
+Thumbs.db
+Desktop.ini
+
+# MANTER VERSIONADO (não ignorar):
+# - *.bas (módulos VB6)
+# - *.frm (forms VB6)
+# - *.vbp (projeto VB6)
+# - *.txt (documentação)
+# - *.md (documentação)
